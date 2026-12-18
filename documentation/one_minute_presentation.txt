@@ -1,0 +1,35 @@
+SKYROUTE – AIRLINE MANAGEMENT SYSTEM
+ONE-MINUTE FACULTY EVALUATION PRESENTATION SCRIPT
+========================================================================
+
+Good morning/afternoon respected faculty members. Today I am presenting
+SkyRoute, a complete full-stack Airline Management and Reservation System
+built as a Database Management Systems project.
+
+In traditional or manual airline reservation workflows, managing concurrent
+seat allocations, dynamic cabin pricing, cancellations, and revenue
+analytics across multiple tables often leads to double-booking, orphan
+records, or inconsistent payment states. SkyRoute solves these exact
+problems with a strictly normalized Third Normal Form (3NF) MySQL 8.0
+relational database called skyroute_airline_db, containing 20 interconnected
+tables.
+
+On the frontend, SkyRoute provides a responsive React, Vite, and Tailwind
+CSS interface featuring a public flight search engine, an interactive cabin
+seat map, a passenger self-service portal with QR-verified downloadable
+PDF e-tickets, and a protected Admin Analytics Dashboard powered by Recharts.
+
+On the backend, a Node.js and Express REST API secures all endpoints with
+JWT authentication, bcrypt password hashing, parameterized queries, and
+role-based access control.
+
+Most importantly, MySQL powers every core operation: we use row-level
+locking with FOR UPDATE inside database transactions to prevent concurrent
+seat double-booking, stored procedures for flight search, booking, and
+policy-based cancellations, triggers for audit logging and passenger
+notifications, views for real-time seat availability and revenue reports,
+and targeted indexes for fast PNR and route lookups.
+
+In summary, SkyRoute delivers an academic yet production-structured
+airline management platform demonstrating true relational integrity, ACID
+transactions, and end-to-end full-stack engineering. Thank you!

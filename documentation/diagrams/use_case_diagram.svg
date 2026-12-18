@@ -1,0 +1,24 @@
+<svg width="960" height="420" viewBox="0 0 960 420" xmlns="http://www.w3.org/2000/svg">
+      <rect x="210" y="15" width="540" height="390" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+      <text x="480" y="40" text-anchor="middle" font-size="14" font-weight="bold" fill="#0B1F3A">SkyRoute Airline Management System Boundary</text>
+      <circle cx="95" cy="95" r="22" fill="#0EA5E9"/><text x="95" y="138" text-anchor="middle" font-size="13" font-weight="bold" fill="#0B1F3A">Guest / Public</text>
+      <circle cx="95" cy="240" r="22" fill="#0B1F3A"/><text x="95" y="283" text-anchor="middle" font-size="13" font-weight="bold" fill="#0B1F3A">Passenger</text>
+      <circle cx="865" cy="200" r="24" fill="#D4AF37"/><text x="865" y="245" text-anchor="middle" font-size="13" font-weight="bold" fill="#0B1F3A">Administrator</text>
+      <ellipse cx="360" cy="85" rx="115" ry="22" fill="#fff" stroke="#0EA5E9" stroke-width="2"/><text x="360" y="89" text-anchor="middle" font-size="12">Search &amp; Filter Flights</text>
+      <ellipse cx="610" cy="85" rx="115" ry="22" fill="#fff" stroke="#0EA5E9" stroke-width="2"/><text x="610" y="89" text-anchor="middle" font-size="12">Register / Login (JWT)</text>
+      <ellipse cx="360" cy="155" rx="115" ry="22" fill="#fff" stroke="#0B1F3A" stroke-width="2"/><text x="360" y="159" text-anchor="middle" font-size="12">Interactive Seat Selection</text>
+      <ellipse cx="360" cy="220" rx="115" ry="22" fill="#fff" stroke="#0B1F3A" stroke-width="2"/><text x="360" y="224" text-anchor="middle" font-size="12">Atomic Booking &amp; Payment</text>
+      <ellipse cx="360" cy="285" rx="115" ry="22" fill="#fff" stroke="#0B1F3A" stroke-width="2"/><text x="360" y="289" text-anchor="middle" font-size="12">Download QR E-Ticket PDF</text>
+      <ellipse cx="360" cy="350" rx="115" ry="22" fill="#fff" stroke="#0B1F3A" stroke-width="2"/><text x="360" y="354" text-anchor="middle" font-size="12">Cancel Booking &amp; Refunds</text>
+      <ellipse cx="610" cy="175" rx="120" ry="22" fill="#fff" stroke="#D97706" stroke-width="2"/><text x="610" y="179" text-anchor="middle" font-size="12">Manage Airlines/Airports/Routes</text>
+      <ellipse cx="610" cy="245" rx="120" ry="22" fill="#fff" stroke="#D97706" stroke-width="2"/><text x="610" y="249" text-anchor="middle" font-size="12">Schedule Flights &amp; Seat Maps</text>
+      <ellipse cx="610" cy="315" rx="120" ry="22" fill="#fff" stroke="#D97706" stroke-width="2"/><text x="610" y="319" text-anchor="middle" font-size="12">Analytics, Reports &amp; Logs</text>
+      <line x1="120" y1="95" x2="245" y2="85" stroke="#64748b" stroke-width="1.5"/>
+      <line x1="120" y1="230" x2="245" y2="155" stroke="#0B1F3A" stroke-width="1.5"/>
+      <line x1="120" y1="240" x2="245" y2="220" stroke="#0B1F3A" stroke-width="1.5"/>
+      <line x1="120" y1="245" x2="245" y2="285" stroke="#0B1F3A" stroke-width="1.5"/>
+      <line x1="120" y1="255" x2="245" y2="350" stroke="#0B1F3A" stroke-width="1.5"/>
+      <line x1="840" y1="190" x2="730" y2="175" stroke="#D97706" stroke-width="1.5"/>
+      <line x1="840" y1="205" x2="730" y2="245" stroke="#D97706" stroke-width="1.5"/>
+      <line x1="840" y1="215" x2="730" y2="315" stroke="#D97706" stroke-width="1.5"/>
+    </svg>
